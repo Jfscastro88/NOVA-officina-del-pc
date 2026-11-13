@@ -35,6 +35,7 @@ export default function Navbar() {
   const { pathname } = useLocation()
   const isHome = pathname === '/'
   const onOpenDay = pathname === '/open-day'
+  const onQuiz = pathname === '/quiz'
 
   const workshopItems = workshopDays.map((day) => ({
     label: ui.days[day.id],
@@ -91,6 +92,16 @@ export default function Navbar() {
             }`}
           >
             {ui.nav.openDay}
+          </Link>
+
+          <Link
+            to="/quiz"
+            aria-current={onQuiz ? 'page' : undefined}
+            className={`text-sm font-semibold transition-colors hover:text-yellow ${
+              onQuiz ? 'text-yellow' : 'text-white/70'
+            }`}
+          >
+            {ui.nav.quiz}
           </Link>
         </nav>
 

@@ -2,9 +2,11 @@ import { useEffect, useState } from 'react'
 import { ZoomIn } from 'lucide-react'
 import { useLanguage } from '../../i18n/useLanguage'
 import ImagePlaceholder from './ImagePlaceholder'
+import { useLocalizedPoster } from './posters/useLocalizedPoster'
 
 export default function SlideImage({ src, alt, emoji, galleryCount, onOpen, placeholder }) {
   const { ui } = useLanguage()
+  const Poster = useLocalizedPoster(src)
   const [failed, setFailed] = useState(false)
   const [loaded, setLoaded] = useState(false)
   const hasGallery = galleryCount > 1
@@ -48,26 +50,32 @@ export default function SlideImage({ src, alt, emoji, galleryCount, onOpen, plac
       aria-label={ui.slides.zoom(alt, hasGallery ? galleryCount : 0)}
     >
       <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-accent/25 bg-black/20 shadow-[0_8px_24px_rgba(124,58,237,0.15)] transition-colors duration-300 group-hover:border-accent/45 group-focus-visible:border-accent/45">
-        {!loaded && (
+        {!loaded && !Poster && (
           <div
             className="absolute inset-0 animate-pulse bg-gradient-to-br from-accent/25 via-white/5 to-primary/30"
             aria-hidden="true"
           />
         )}
-        <img
-          src={src}
-          alt={alt}
-          loading="lazy"
-          decoding="async"
-          onLoad={() => setLoaded(true)}
-          onError={() => {
-            setFailed(true)
-            setLoaded(true)
-          }}
-          className={`h-full w-full object-contain transition-all duration-300 group-hover:scale-[1.02] ${
-            loaded ? 'opacity-100' : 'opacity-0'
-          }`}
-        />
+        {Poster ? (
+          <div className="absolute inset-0">
+            <Poster />
+          </div>
+        ) : (
+          <img
+            src={src}
+            alt={alt}
+            loading="lazy"
+            decoding="async"
+            onLoad={() => setLoaded(true)}
+            onError={() => {
+              setFailed(true)
+              setLoaded(true)
+            }}
+            className={`h-full w-full object-contain transition-all duration-300 group-hover:scale-[1.02] ${
+              loaded ? 'opacity-100' : 'opacity-0'
+            }`}
+          />
+        )}
       </div>
       <span className="absolute bottom-2 right-2 flex min-h-8 items-center gap-1 rounded-full border border-white/15 bg-black/65 px-2.5 py-1 text-[11px] font-bold text-white backdrop-blur-sm transition-colors group-hover:border-[#FACC15]/40 group-hover:bg-black/75 sm:bottom-3 sm:right-3 sm:min-h-0 sm:gap-1.5 sm:px-3 sm:py-1.5 sm:text-xs">
         <ZoomIn size={14} />

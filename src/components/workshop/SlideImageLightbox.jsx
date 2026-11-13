@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ChevronLeft, ChevronRight, X, ZoomIn, ZoomOut } from 'lucide-react'
 import { useLanguage } from '../../i18n/useLanguage'
+import { useLocalizedPoster } from './posters/useLocalizedPoster'
 
 export default function SlideImageLightbox({ images, alt, emoji, startIndex = 0, onClose }) {
   const { ui } = useLanguage()
@@ -10,6 +11,7 @@ export default function SlideImageLightbox({ images, alt, emoji, startIndex = 0,
 
   const list = images?.length ? images : []
   const current = list[index]
+  const Poster = useLocalizedPoster(current)
   const hasMultiple = list.length > 1
 
   const goPrev = () => {
@@ -122,7 +124,14 @@ export default function SlideImageLightbox({ images, alt, emoji, startIndex = 0,
         className="flex max-h-[85vh] max-w-[90vw] items-center justify-center overflow-auto"
         onClick={(e) => e.stopPropagation()}
       >
-        {failed[current] ? (
+        {Poster ? (
+          <div
+            className="h-[min(85vh,780px)] w-[min(92vw,1100px)] overflow-hidden rounded-xl"
+            style={{ transform: `scale(${zoom})` }}
+          >
+            <Poster />
+          </div>
+        ) : failed[current] ? (
           <div className="flex h-64 w-64 items-center justify-center text-8xl">{emoji}</div>
         ) : (
           <img

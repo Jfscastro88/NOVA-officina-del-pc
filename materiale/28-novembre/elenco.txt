@@ -1,0 +1,34 @@
+Copia sul Desktop di ogni computer il contenuto di da-copiare-sul-desktop.
+Non copiare questo elenco.
+
+Sul Desktop devono comparire questi quattro elementi:
+
+- foto1                 file
+- doc1                  file
+- video1                file
+- nuova cartella        cartella (dentro c’è bozza.txt)
+
+Durante la lezione i ragazzi creano da soli la cartella Officina del PC
+con Documenti, Immagini, Video e Progetti.
+
+Poi sistemano i quattro elementi:
+
+- foto1            diventa foto-cpu              e va in Immagini
+- doc1             diventa appunti-ram           e va in Documenti
+- video1           diventa video-assemblaggio    e va in Video
+- nuova cartella   diventa progetto-hardware     e va in Progetti
+
+Col mouse: F2 per rinominare, poi trascinare.
+Nel terminale, dalla cartella che contiene i quattro elementi:
+
+Ubuntu
+mv foto1 "Officina del PC/Immagini/foto-cpu"
+mv doc1 "Officina del PC/Documenti/appunti-ram"
+mv video1 "Officina del PC/Video/video-assemblaggio"
+mv "nuova cartella" "Officina del PC/Progetti/progetto-hardware"
+
+Windows (Prompt dei comandi)
+move foto1 "Officina del PC\Immagini\foto-cpu"
+move doc1 "Officina del PC\Documenti\appunti-ram"
+move video1 "Officina del PC\Video\video-assemblaggio"
+move "nuova cartella" "Officina del PC\Progetti\progetto-hardware"

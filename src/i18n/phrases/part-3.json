@@ -387,6 +387,114 @@
     "en": "A folder made inside another folder.",
     "ar": "مجلد يُنشأ داخل مجلد آخر."
   },
+  "Prova su Ubuntu e su Windows": {
+    "en": "Try it on Ubuntu and on Windows",
+    "ar": "جرّبه على أوبونتو وعلى ويندوز"
+  },
+  "Stessa missione, due modi: con il mouse e nel terminale.": {
+    "en": "Same mission, two ways: with the mouse and in the terminal.",
+    "ar": "نفس المهمة، بطريقتين: بالفأرة وفي الطرفية."
+  },
+  "Per cancellare usa il cestino, non i comandi del terminale. cp e copy lasciano l’originale; mv, move e il trascinamento lo spostano.": {
+    "en": "To delete, use the recycle bin, not terminal commands. cp and copy leave the original; mv, move, and dragging move it.",
+    "ar": "للحذف استخدم سلة المحذوفات، وليس أوامر الطرفية. cp و copy يبقيان الأصل؛ mv و move والسحب ينقلون الملف."
+  },
+  "Ubuntu": {
+    "en": "Ubuntu",
+    "ar": "أوبونتو"
+  },
+  "Windows": {
+    "en": "Windows",
+    "ar": "ويندوز"
+  },
+  "Con il mouse": {
+    "en": "With the mouse",
+    "ar": "بالفأرة"
+  },
+  "Nel terminale": {
+    "en": "In the terminal",
+    "ar": "في الطرفية"
+  },
+  "Apri l’app File.": {
+    "en": "Open the Files app.",
+    "ar": "افتح تطبيق الملفات."
+  },
+  "Tasto destro → Nuova cartella → Officina del PC.": {
+    "en": "Right-click → New folder → Officina del PC.",
+    "ar": "زر أيمن → مجلد جديد → أوفيتشينا دل بي سي."
+  },
+  "Dentro crea Documenti, Immagini, Video e Progetti, sempre con il tasto destro.": {
+    "en": "Inside, create Documents, Pictures, Videos, and Projects, again with a right-click.",
+    "ar": "في الداخل أنشئ مستندات وصور وفيديو ومشاريع، دائماً بالزر الأيمن."
+  },
+  "Tasto destro sul file → Copia. Entra in Documenti → Incolla.": {
+    "en": "Right-click the file → Copy. Open Documents → Paste.",
+    "ar": "زر أيمن على الملف → نسخ. ادخل إلى مستندات → لصق."
+  },
+  "Trascinare il file in un’altra cartella lo sposta.": {
+    "en": "Dragging the file into another folder moves it.",
+    "ar": "سحب الملف إلى مجلد آخر ينقله."
+  },
+  "Si apre con Ctrl + Alt + T": {
+    "en": "Open it with Ctrl + Alt + T",
+    "ar": "يُفتح بـ Ctrl + Alt + T"
+  },
+  "Apri Esplora file con Windows + E.": {
+    "en": "Open File Explorer with Windows + E.",
+    "ar": "افتح مستكشف الملفات بـ Windows + E."
+  },
+  "Tasto destro → Nuovo → Cartella → Officina del PC.": {
+    "en": "Right-click → New → Folder → Officina del PC.",
+    "ar": "زر أيمن → جديد → مجلد → أوفيتشينا دل بي سي."
+  },
+  "Dentro crea Documenti, Immagini, Video e Progetti con Nuovo → Cartella.": {
+    "en": "Inside, create Documents, Pictures, Videos, and Projects with New → Folder.",
+    "ar": "في الداخل أنشئ مستندات وصور وفيديو ومشاريع عبر جديد → مجلد."
+  },
+  "Seleziona il file, Ctrl + C. Apri Documenti, Ctrl + V.": {
+    "en": "Select the file, Ctrl + C. Open Documents, Ctrl + V.",
+    "ar": "حدّد الملف، Ctrl + C. افتح مستندات، Ctrl + V."
+  },
+  "Anche qui, trascinare il file in un’altra cartella lo sposta.": {
+    "en": "Here too, dragging the file into another folder moves it.",
+    "ar": "هنا أيضاً، سحب الملف إلى مجلد آخر ينقله."
+  },
+  "Apri il Prompt dei comandi": {
+    "en": "Open Command Prompt",
+    "ar": "افتح موجه الأوامر"
+  },
+  "Esercizio: metti in ordine i file mischiati": {
+    "en": "Exercise: sort the mixed-up files",
+    "ar": "تمرين: رتّب الملفات المختلطة"
+  },
+  "Sul Desktop ci sono quattro nomi poco chiari. Rinomina ciascuno e mettilo nella cartella giusta. Prima col mouse, poi rifai gli spostamenti nel terminale.": {
+    "en": "On the Desktop there are four unclear names. Rename each one and put it in the right folder. First with the mouse, then do the same moves in the terminal.",
+    "ar": "على سطح المكتب أربعة أسماء غير واضحة. غيّر اسم كل واحد وضعه في المجلد الصحيح. أولاً بالفأرة، ثم أعد النقل نفسه في الطرفية."
+  },
+  "foto1 diventa foto-cpu e va in Immagini.": {
+    "en": "foto1 becomes foto-cpu and goes in Pictures.",
+    "ar": "foto1 يصبح foto-cpu ويذهب إلى صور."
+  },
+  "doc1 diventa appunti-ram e va in Documenti.": {
+    "en": "doc1 becomes appunti-ram and goes in Documents.",
+    "ar": "doc1 يصبح appunti-ram ويذهب إلى مستندات."
+  },
+  "video1 diventa video-assemblaggio e va in Video.": {
+    "en": "video1 becomes video-assemblaggio and goes in Videos.",
+    "ar": "video1 يصبح video-assemblaggio ويذهب إلى فيديو."
+  },
+  "nuova cartella diventa progetto-hardware e va in Progetti.": {
+    "en": "nuova cartella becomes progetto-hardware and goes in Projects.",
+    "ar": "nuova cartella يصبح progetto-hardware ويذهب إلى مشاريع."
+  },
+  "Col mouse: premi F2 per rinominare, poi trascina nella cartella giusta.": {
+    "en": "With the mouse: press F2 to rename, then drag it into the right folder.",
+    "ar": "بالفأرة: اضغط F2 لتغيير الاسم، ثم اسحب إلى المجلد الصحيح."
+  },
+  "Nel terminale un solo comando rinomina e sposta.": {
+    "en": "In the terminal, one command both renames and moves.",
+    "ar": "في الطرفية أمر واحد يغيّر الاسم وينقل."
+  },
   "Immagine futura: esempio di cartelle organizzate": {
     "en": "Future image: example of tidy folders",
     "ar": "صورة لاحقة: مثال على مجلدات مرتّبة"
@@ -670,6 +778,22 @@
   "Apri Esplora file.": {
     "en": "Open File Explorer.",
     "ar": "افتح مستكشف الملفات."
+  },
+  "Apri le cartelle": {
+    "en": "Open the folders",
+    "ar": "افتح المجلدات"
+  },
+  "Su Windows apri Esplora file. Su Ubuntu apri l’app File.": {
+    "en": "On Windows, open File Explorer. On Ubuntu, open the Files app.",
+    "ar": "على ويندوز افتح مستكشف الملفات. على أوبونتو افتح تطبيق الملفات."
+  },
+  "Metti in ordine i file mischiati": {
+    "en": "Sort the mixed-up files",
+    "ar": "رتّب الملفات المختلطة"
+  },
+  "Rinomina foto1, doc1, video1 e nuova cartella, poi mettili in Immagini, Documenti, Video e Progetti.": {
+    "en": "Rename foto1, doc1, video1, and nuova cartella, then put them in Pictures, Documents, Videos, and Projects.",
+    "ar": "غيّر أسماء foto1 و doc1 و video1 و nuova cartella، ثم ضعها في صور ومستندات وفيديو ومشاريع."
   },
   "Dal componente al computer completo": {
     "en": "From a part to a complete computer",
@@ -1075,9 +1199,9 @@
     "en": "Have them really use folders, files, and keyboard commands.",
     "ar": "اجعلهم يستخدمون فعلاً المجلدات والملفات وأوامر لوحة المفاتيح."
   },
-  "Ogni ragazzo o gruppo esegue la sfida pratica. Mostra una fase alla volta. Non mostrare immediatamente tutte le soluzioni.": {
-    "en": "Each kid or group does the hands-on challenge. Show one step at a time. Do not show all the answers right away.",
-    "ar": "كل طفل أو مجموعة ينفّذ التحدّي العملي. اعرض مرحلة واحدة في كل مرة. لا تُظهر كل الحلول فوراً."
+  "Ogni ragazzo o gruppo esegue la sfida pratica. Mostra una fase alla volta. Non mostrare immediatamente tutte le soluzioni. Prima il mouse, poi gli stessi passi nel terminale, una volta su Ubuntu e una su Windows.": {
+    "en": "Each kid or group does the hands-on challenge. Show one step at a time. Do not show all the answers right away. First the mouse, then the same steps in the terminal, once on Ubuntu and once on Windows.",
+    "ar": "كل طفل أو مجموعة ينفّذ التحدّي العملي. اعرض مرحلة واحدة في كل مرة. لا تُظهر كل الحلول فوراً. أولاً الفأرة، ثم الخطوات نفسها في الطرفية، مرة على أوبونتو ومرة على ويندوز."
   },
   "File, cartella, sottocartella": {
     "en": "File, folder, folder inside a folder",
@@ -1090,6 +1214,10 @@
   "Elimina, cestino, ricerca, salvataggio": {
     "en": "Delete, recycle bin, search, save",
     "ar": "حذف، سلة المحذوفات، بحث، حفظ"
+  },
+  "Nomi poco chiari da sistemare: foto1, doc1, video1, nuova cartella": {
+    "en": "Unclear names to fix: foto1, doc1, video1, nuova cartella",
+    "ar": "أسماء غير واضحة للترتيب: foto1 و doc1 و video1 و nuova cartella"
   },
   "Qual è la differenza tra copiare e spostare?": {
     "en": "What is the difference between copying and moving?",

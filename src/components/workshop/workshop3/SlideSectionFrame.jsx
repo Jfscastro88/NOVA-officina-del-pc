@@ -5,7 +5,7 @@ import SlideImage from '../SlideImage'
 import SlideImageLightbox from '../SlideImageLightbox'
 import { resolveSlideImages } from '../slideImages'
 
-export default function SlideSectionFrame({ section, children, subtitle }) {
+export default function SlideSectionFrame({ section, children, subtitle, footer }) {
   const { ui } = useLanguage()
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const { primary, gallery, placeholder } = resolveSlideImages(section)
@@ -80,6 +80,7 @@ export default function SlideSectionFrame({ section, children, subtitle }) {
             )}
           </div>
         </div>
+        {footer}
       </article>
 
       {lightboxOpen && (gallery.length > 0 || primary) && (

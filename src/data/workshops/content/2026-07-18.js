@@ -645,6 +645,92 @@ export default {
           text: "Una cartella creata dentro un’altra cartella.",
         },
       ],
+      osExamples: {
+        title: "Prova su Ubuntu e su Windows",
+        intro: "Stessa missione, due modi: con il mouse e nel terminale.",
+        note: "Per cancellare usa il cestino, non i comandi del terminale. cp e copy lasciano l’originale; mv, move e il trascinamento lo spostano.",
+        systems: [
+          {
+            id: "ubuntu",
+            title: "Ubuntu",
+            emoji: "🐧",
+            accent: "purple",
+            mouseTitle: "Con il mouse",
+            mouseSteps: [
+              "Apri l’app File.",
+              "Tasto destro → Nuova cartella → Officina del PC.",
+              "Dentro crea Documenti, Immagini, Video e Progetti, sempre con il tasto destro.",
+              "Tasto destro sul file → Copia. Entra in Documenti → Incolla.",
+              "Trascinare il file in un’altra cartella lo sposta.",
+            ],
+            terminalTitle: "Nel terminale",
+            terminalOpen: "Si apre con Ctrl + Alt + T",
+            commands: `mkdir "Officina del PC"
+cd "Officina del PC"
+mkdir Documenti Immagini Video Progetti
+touch componenti-pc.txt
+cp componenti-pc.txt Documenti/
+mv componenti-pc.txt Immagini/`,
+          },
+          {
+            id: "windows",
+            title: "Windows",
+            emoji: "🪟",
+            accent: "yellow",
+            mouseTitle: "Con il mouse",
+            mouseSteps: [
+              "Apri Esplora file con Windows + E.",
+              "Tasto destro → Nuovo → Cartella → Officina del PC.",
+              "Dentro crea Documenti, Immagini, Video e Progetti con Nuovo → Cartella.",
+              "Seleziona il file, Ctrl + C. Apri Documenti, Ctrl + V.",
+              "Anche qui, trascinare il file in un’altra cartella lo sposta.",
+            ],
+            terminalTitle: "Nel terminale",
+            terminalOpen: "Apri il Prompt dei comandi",
+            commands: `mkdir "Officina del PC"
+cd "Officina del PC"
+mkdir Documenti Immagini Video Progetti
+echo.>componenti-pc.txt
+copy componenti-pc.txt Documenti
+move componenti-pc.txt Immagini`,
+          },
+        ],
+        exercise: {
+          title: "Esercizio: metti in ordine i file mischiati",
+          intro:
+            "Sul Desktop ci sono quattro nomi poco chiari. Rinomina ciascuno e mettilo nella cartella giusta. Prima col mouse, poi rifai gli spostamenti nel terminale.",
+          items: [
+            "foto1 diventa foto-cpu e va in Immagini.",
+            "doc1 diventa appunti-ram e va in Documenti.",
+            "video1 diventa video-assemblaggio e va in Video.",
+            "nuova cartella diventa progetto-hardware e va in Progetti.",
+          ],
+          mouse: "Col mouse: premi F2 per rinominare, poi trascina nella cartella giusta.",
+          terminalTitle: "Nel terminale un solo comando rinomina e sposta.",
+          terminal: [
+            {
+              id: "ubuntu-sort",
+              title: "Ubuntu",
+              emoji: "🐧",
+              accent: "purple",
+              commands: `mv foto1 "Officina del PC/Immagini/foto-cpu"
+mv doc1 "Officina del PC/Documenti/appunti-ram"
+mv video1 "Officina del PC/Video/video-assemblaggio"
+mv "nuova cartella" "Officina del PC/Progetti/progetto-hardware"`,
+            },
+            {
+              id: "windows-sort",
+              title: "Windows",
+              emoji: "🪟",
+              accent: "yellow",
+              commands: `move foto1 "Officina del PC\\Immagini\\foto-cpu"
+move doc1 "Officina del PC\\Documenti\\appunti-ram"
+move video1 "Officina del PC\\Video\\video-assemblaggio"
+move "nuova cartella" "Officina del PC\\Progetti\\progetto-hardware"`,
+            },
+          ],
+        },
+      },
       placeholder: {
         id: "w4-folders",
         label: "Immagine futura: esempio di cartelle organizzate",
@@ -831,9 +917,17 @@ export default {
         {
           id: "s11",
           number: 11,
-          title: "Apri Esplora file",
-          description: "Apri Esplora file.",
+          title: "Apri le cartelle",
+          description: "Su Windows apri Esplora file. Su Ubuntu apri l’app File.",
           keys: "Windows + E",
+        },
+        {
+          id: "s12",
+          number: 12,
+          title: "Metti in ordine i file mischiati",
+          description:
+            "Rinomina foto1, doc1, video1 e nuova cartella, poi mettili in Immagini, Documenti, Video e Progetti.",
+          keys: "F2",
         },
       ],
     },
@@ -1105,11 +1199,12 @@ export default {
         duration: "20 min",
         objective: "Far utilizzare concretamente cartelle, file e comandi da tastiera.",
         howToExplain:
-          "Ogni ragazzo o gruppo esegue la sfida pratica. Mostra una fase alla volta. Non mostrare immediatamente tutte le soluzioni.",
+          "Ogni ragazzo o gruppo esegue la sfida pratica. Mostra una fase alla volta. Non mostrare immediatamente tutte le soluzioni. Prima il mouse, poi gli stessi passi nel terminale, una volta su Ubuntu e una su Windows.",
         examples: [
           "File, cartella, sottocartella",
           "Copia, incolla, taglia, rinomina",
           "Elimina, cestino, ricerca, salvataggio",
+          "Nomi poco chiari da sistemare: foto1, doc1, video1, nuova cartella",
         ],
         questions: [
           "Qual è la differenza tra copiare e spostare?",

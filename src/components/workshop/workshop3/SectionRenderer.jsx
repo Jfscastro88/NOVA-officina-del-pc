@@ -23,6 +23,12 @@ import ShortcutCardsSection from './sections/ShortcutCardsSection'
 import ChallengeSection from './sections/ChallengeSection'
 import JourneyRecapSection from './sections/JourneyRecapSection'
 import WrapUpSection from './sections/WrapUpSection'
+import HierarchySection from './sections/HierarchySection'
+import PipelineSection from './sections/PipelineSection'
+import NeuralNetSection from './sections/NeuralNetSection'
+import CloudLocalSection from './sections/CloudLocalSection'
+import PromptSection from './sections/PromptSection'
+import LabSection from './sections/LabSection'
 
 const RENDERERS = {
   // Workshop 3 (by id)
@@ -53,6 +59,12 @@ const RENDERERS = {
   challenge: ChallengeSection,
   'journey-recap': JourneyRecapSection,
   'wrap-up': WrapUpSection,
+  hierarchy: HierarchySection,
+  pipeline: PipelineSection,
+  'neural-net': NeuralNetSection,
+  'cloud-local': CloudLocalSection,
+  prompt: PromptSection,
+  lab: LabSection,
 }
 
 export default function SectionRenderer({ section }) {

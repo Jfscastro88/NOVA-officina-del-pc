@@ -194,6 +194,23 @@ export default function TeacherSlideContent({ section }) {
         </div>
       )}
 
+      {section.faqs?.length > 0 && (
+        <InfoBox
+          icon={MessageCircle}
+          title={ui.slides.studentFaqs}
+          color="border-accent/30 bg-accent/10 text-accent"
+        >
+          <div className="space-y-2">
+            {section.faqs.map((faq) => (
+              <div key={faq.q} className="rounded-lg border border-white/10 bg-white/5 px-3 py-2">
+                <p className="text-sm font-bold text-white">{faq.q}</p>
+                <p className="mt-1 text-xs leading-relaxed text-white/75 sm:text-sm">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </InfoBox>
+      )}
+
       {section.questions?.length > 0 && (
         <InfoBox icon={MessageCircle} title={ui.slides.ask} color="border-[#FACC15]/20 bg-[#FACC15]/5 text-[#FACC15]">
           <BulletList items={section.questions} />

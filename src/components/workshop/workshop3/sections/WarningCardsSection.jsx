@@ -28,6 +28,24 @@ export default function WarningCardsSection({ section }) {
           </motion.div>
         ))}
       </div>
+
+      {section.rules?.length > 0 && (
+        <div className="mt-4 rounded-xl border-2 border-[#FACC15]/40 bg-[#FACC15]/10 p-3 sm:rounded-2xl sm:p-4">
+          {section.rulesTitle && (
+            <h3 className="mb-2 text-xs font-extrabold uppercase tracking-wider text-[#FACC15] sm:text-sm">
+              {section.rulesTitle}
+            </h3>
+          )}
+          <ul className="space-y-1.5">
+            {section.rules.map((rule) => (
+              <li key={rule} className="flex items-start gap-2 text-sm font-semibold text-white">
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#FACC15]" />
+                {rule}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </SlideSectionFrame>
   )
 }

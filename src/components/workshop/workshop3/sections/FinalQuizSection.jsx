@@ -15,6 +15,10 @@ export default function FinalQuizSection({ section }) {
   const answered = answers[question.id] !== undefined
   const score = Object.values(answers).filter((a) => a.correct).length
   const finished = Object.keys(answers).length === questions.length
+  const goodAt = section.goodAt ?? 3
+  const perfectText = section.quizPerfect ?? ui.slides.quizPerfect
+  const goodText = section.quizGood ?? ui.slides.quizGood
+  const keepText = section.quizKeep ?? ui.slides.quizKeep
 
   const handleAnswer = (answer) => {
     if (answered) return
@@ -34,7 +38,20 @@ export default function FinalQuizSection({ section }) {
   }
 
   return (
-    <SlideSectionFrame section={section} subtitle={ui.slides.quizSubtitle}>
+    <SlideSectionFrame section={section} subtitle={section.quizSubtitle ?? ui.slides.quizSubtitle}>
+      {section.recap?.length > 0 && (
+        <div className="mb-4 flex flex-wrap gap-1.5 sm:gap-2">
+          {section.recap.map((item) => (
+            <span
+              key={item}
+              className="rounded-full border border-accent/30 bg-accent/15 px-2.5 py-1 text-[11px] font-bold text-[#FACC15] sm:px-3 sm:text-xs"
+            >
+              {item}
+            </span>
+          ))}
+        </div>
+      )}
+
       <div className="mb-3 h-2 overflow-hidden rounded-full bg-white/10">
         <motion.div
           className="h-full rounded-full bg-gradient-to-r from-accent to-[#FACC15]"
@@ -128,16 +145,18 @@ export default function FinalQuizSection({ section }) {
         <div className="mt-4 rounded-xl border border-[#FACC15]/30 bg-[#FACC15]/10 p-4 text-center">
           <Trophy size={32} className="mx-auto text-[#FACC15]" />
           <p className="mt-2 font-display text-base text-white sm:text-lg">
-            {score === questions.length
-              ? ui.slides.quizPerfect
-              : score >= 3
-                ? ui.slides.quizGood
-                : ui.slides.quizKeep}
+            {score === questions.length ? perfectText : score >= goodAt ? goodText : keepText}
           </p>
           <p className="mt-1 text-xs text-white/70">
             {ui.slides.quizScore(score, questions.length)}
           </p>
         </div>
+      )}
+
+      {section.closing && (
+        <p className="mt-4 rounded-xl border border-[#FACC15]/30 bg-[#FACC15]/10 p-3 text-sm font-semibold leading-relaxed text-white sm:p-4 sm:text-base">
+          {section.closing}
+        </p>
       )}
     </SlideSectionFrame>
   )

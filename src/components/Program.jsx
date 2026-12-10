@@ -8,7 +8,7 @@ const sessionMeta = [
   { id: '2026-07-04', accent: 'border-yellow', link: '/workshop/2026-07-04' },
   { id: '2026-07-11', accent: 'border-fuchsia-400', link: '/workshop/2026-07-11' },
   { id: '2026-07-18', accent: 'border-accent', link: '/workshop/2026-07-18' },
-  { id: '2026-12-12', accent: 'border-yellow' },
+  { id: '2026-12-12', accent: 'border-yellow', link: '/workshop/2026-12-12' },
 ]
 
 export default function Program() {

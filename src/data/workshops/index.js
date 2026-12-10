@@ -3,6 +3,7 @@ import teacher20260627 from './teachers/2026-06-27'
 import content20260704 from './content/2026-07-04'
 import content20260711 from './content/2026-07-11'
 import content20260718 from './content/2026-07-18'
+import content20261212 from './content/2026-12-12'
 import { toStudentWorkshop, toTeacherWorkshop } from './adapters'
 
 /**
@@ -41,6 +42,12 @@ export const workshopDays = [
     studentPath: '/workshop/2026-07-18',
     teacherPath: '/docenti/2026-07-18',
   },
+  {
+    id: '2026-12-12',
+    label: '12 dicembre',
+    studentPath: '/workshop/2026-12-12',
+    teacherPath: '/docenti/2026-12-12',
+  },
 ]
 
 const workshopContent = {
@@ -54,6 +61,7 @@ export function getSharedWorkshop(id) {
 const interactiveWorkshops = {
   '2026-07-11': content20260711,
   '2026-07-18': content20260718,
+  '2026-12-12': content20261212,
 }
 
 const studentWorkshops = {

@@ -110,12 +110,30 @@ export default function DetailCardsSection({ section }) {
                 )}
 
                 <div className="space-y-3">
+                  {active.detail && (
+                    <p className="text-sm leading-relaxed text-white/85 sm:text-base">{active.detail}</p>
+                  )}
                   {active.function && (
                     <DetailRow label={ui.slides.function} text={active.function} />
                   )}
                   {active.mount && <DetailRow label={ui.slides.whereItGoes} text={active.mount} />}
                   {active.without && (
                     <DetailRow label={ui.slides.ifMissing} text={active.without} />
+                  )}
+                  {active.examples?.length > 0 && (
+                    <div>
+                      <p className="mb-1.5 text-[10px] font-extrabold uppercase tracking-wider text-[#FACC15] sm:text-xs">
+                        {ui.slides.examples}
+                      </p>
+                      <ul className="space-y-1.5">
+                        {active.examples.map((item) => (
+                          <li key={item} className="flex items-start gap-2 text-sm text-white/85">
+                            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#FACC15]" />
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
                   )}
                   {active.checks?.length > 0 && (
                     <div>

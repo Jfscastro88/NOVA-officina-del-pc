@@ -1,6 +1,44 @@
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Star } from 'lucide-react'
 import SlideSectionFrame from '../SlideSectionFrame'
+
+function OutputSwitcher({ title, promptExample, outputs }) {
+  const [index, setIndex] = useState(0)
+  const current = outputs[index]
+
+  return (
+    <div className="mt-4 rounded-xl border border-accent/30 bg-accent/10 p-3 sm:mt-5 sm:rounded-2xl sm:p-4">
+      {title && (
+        <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#FACC15] sm:text-xs">
+          {title}
+        </p>
+      )}
+      {promptExample && (
+        <p className="mt-1 text-sm font-semibold text-white sm:text-base">“{promptExample}”</p>
+      )}
+      <div className="mt-3 flex flex-wrap gap-1.5">
+        {outputs.map((item, itemIndex) => (
+          <button
+            key={item.id}
+            type="button"
+            onClick={() => setIndex(itemIndex)}
+            className={`rounded-full border px-3 py-1 text-[11px] font-bold sm:text-xs ${
+              itemIndex === index
+                ? 'border-[#FACC15] bg-[#FACC15] text-[#0B1020]'
+                : 'border-white/15 bg-white/5 text-white/80 hover:border-accent/40'
+            }`}
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
+      {current?.text && (
+        <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">{current.text}</p>
+      )}
+    </div>
+  )
+}
 
 /** Griglia di azioni semplici (operazioni sui file) */
 export default function ActionCardsSection({ section }) {
@@ -25,6 +63,14 @@ export default function ActionCardsSection({ section }) {
           </motion.div>
         ))}
       </div>
+
+      {section.outputs?.length > 0 && (
+        <OutputSwitcher
+          title={section.switchTitle}
+          promptExample={section.promptExample}
+          outputs={section.outputs}
+        />
+      )}
 
       {section.note && (
         <div className="mt-4 rounded-xl border-2 border-[#FACC15]/40 bg-[#FACC15]/10 p-3 sm:mt-5 sm:rounded-2xl sm:p-4">

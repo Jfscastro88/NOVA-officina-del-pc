@@ -439,7 +439,7 @@ export default {
       title: "Come si utilizza l'AI? I prompt",
       emoji: "✍️",
       time: "10:53",
-      ...media("09-prompt.jpg", "Segnaposto: confronto tra un prompt vago e uno preciso"),
+      ...media("09-prompt.png", "Come si utilizza l'AI: i prompt"),
       explanation:
         "Il prompt è la richiesta che scrivi. Quattro elementi la rendono più chiara. Un prompt migliore può dare un risultato più utile, ma non lo rende automaticamente corretto.",
       elements: [
@@ -460,7 +460,7 @@ export default {
       title: "Cosa possiamo creare con l'AI?",
       emoji: "✨",
       time: "11:01",
-      ...media("10-ai-generativa.jpg", "Segnaposto: testi, immagini, musica e codice creati con l'AI"),
+      ...media("10-ai-generativa.png", "Cosa possiamo creare con l'AI"),
       explanation: "Lo stesso strumento può aiutare in lavori diversi. Il risultato è un punto di partenza, non un compito già finito.",
       cards: [
         { id: "testi", title: "Testi e racconti", emoji: "📖", text: "Storie, dialoghi, spiegazioni." },
@@ -488,7 +488,11 @@ export default {
       title: "Come utilizzano l'AI le aziende?",
       emoji: "🏢",
       time: "11:06",
-      ...media("11-aziende.jpg", "Segnaposto: AI in industria, medicina, auto, banche e negozi"),
+      ...media("11-aziende.png", "Come usano l'AI le aziende"),
+      gallery: [
+        "/images/intelligenza-artificiale/11-aziende.png",
+        "/images/intelligenza-artificiale/extra1.png",
+      ],
       hint: "Tocca un settore. L'AI è un supporto: le decisioni importanti restano delle persone.",
       rule: "Le aziende la usano per automatizzare lavori ripetitivi, andare più veloci, analizzare tanti dati e avere un supporto alle decisioni.",
       cards: [
@@ -549,7 +553,11 @@ export default {
       title: "AI Cloud e AI Locale",
       emoji: "☁️",
       time: "11:13",
-      ...media("12-cloud-locale.jpg", "Segnaposto: percorso cloud confrontato con il computer locale"),
+      ...media("12-cloud-locale.png", "AI Cloud e AI Locale"),
+      gallery: [
+        "/images/intelligenza-artificiale/12-cloud-locale.png",
+        "/images/intelligenza-artificiale/extra-2-ai-Local.png",
+      ],
       explanation:
         "Puoi usare un modello su server lontani oppure, se il computer regge, sul tuo PC. Tocca un passaggio dei due percorsi.",
       paths: [
@@ -597,7 +605,7 @@ export default {
       title: "Hardware necessario per l'AI",
       emoji: "🔌",
       time: "11:20",
-      ...media("13-hardware-ai.jpg", "Segnaposto: CPU, GPU, RAM, VRAM e data center"),
+      ...media("13-hardware-ai.png", "Hardware necessario per l'AI"),
       hint: "Colleghiamo l'AI alle giornate sull'hardware. Non esiste una configurazione valida per ogni modello.",
       rule: "Eseguire un modello piccolo e uno molto grande non chiede le stesse risorse. Dipende dal modello e da come è configurato.",
       cards: [
@@ -658,7 +666,11 @@ export default {
       title: "Limiti, rischi e sicurezza",
       emoji: "🛡️",
       time: "11:27",
-      ...media("14-sicurezza.jpg", "Segnaposto: limiti dell'AI, privacy e verifica delle fonti"),
+      ...media("extra-security-2.png", "Allucinazioni, deepfake, privacy e sicurezza"),
+      gallery: [
+        "/images/intelligenza-artificiale/extra-security-2.png",
+        "/images/intelligenza-artificiale/14-sicurezza.png",
+      ],
       explanation: "L'AI non è perfetta. Una risposta ben scritta può essere sbagliata, ingiusta o pericolosa da copiare.",
       cards: [
         {
@@ -720,7 +732,7 @@ export default {
       title: "Laboratorio pratico",
       emoji: "🧪",
       time: "11:35",
-      ...media("15-laboratorio.jpg", "Segnaposto: studenti al lavoro con quattro esperimenti"),
+      ...media("15-laboratorio.png", "Laboratorio pratico"),
       explanation: "Quattro prove brevi. Copia il prompt, provalo su un servizio consentito dalla scuola e poi rispondi alla domanda.",
       objectiveLabel: "Obiettivo",
       instructionsLabel: "Istruzioni",
@@ -787,7 +799,7 @@ export default {
       title: "Riepilogo e sfida finale",
       emoji: "🏁",
       time: "11:53",
-      ...media("16-riepilogo.jpg", "Segnaposto: riepilogo della giornata sull'intelligenza artificiale"),
+      ...media("16-riepilogo.png", "Riepilogo e sfida finale"),
       quizSubtitle: "Prima i concetti, poi sette domande.",
       recap: [
         "AI, Machine Learning, Deep Learning",

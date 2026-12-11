@@ -27,11 +27,14 @@ Nel codice i percorsi sono in `src/data/workshops/content/2026-12-12.js`, nella 
 | `06-llm.png` | Come funziona un LLM (già inserita) |
 | `07-modelli-ai.png` | I modelli AI sono tutti uguali? (già inserita) |
 | `08-tipologie-modelli.png` | Tipologie di modelli (già inserita) |
-| `09-prompt.jpg` | I prompt |
-| `10-ai-generativa.jpg` | Cosa possiamo creare |
-| `11-aziende.jpg` | Come usano l’AI le aziende |
-| `12-cloud-locale.jpg` | AI Cloud e AI Locale |
-| `13-hardware-ai.jpg` | Hardware per l’AI |
-| `14-sicurezza.jpg` | Limiti, rischi e sicurezza |
-| `15-laboratorio.jpg` | Laboratorio pratico |
-| `16-riepilogo.jpg` | Riepilogo e sfida finale |
+| `09-prompt.png` | I prompt (già inserita) |
+| `10-ai-generativa.png` | Cosa possiamo creare (già inserita) |
+| `11-aziende.png` | Come usano l’AI le aziende (già inserita) |
+| `extra1.png` | Seconda immagine della slide aziende, in galleria |
+| `12-cloud-locale.png` | AI Cloud e AI Locale (già inserita) |
+| `extra-2-ai-Local.png` | Seconda immagine della slide cloud, tabella di confronto |
+| `13-hardware-ai.png` | Hardware per l’AI (già inserita) |
+| `extra-security-2.png` | Prima immagine della slide sicurezza |
+| `14-sicurezza.png` | Seconda immagine della slide sicurezza, vantaggi e rischi |
+| `15-laboratorio.png` | Laboratorio pratico (già inserita) |
+| `16-riepilogo.png` | Riepilogo e sfida finale (già inserita) |
